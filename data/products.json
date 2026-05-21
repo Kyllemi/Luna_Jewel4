@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Золота каблучка",
+    "type": "ring",
+    "price": 2500,
+    "popularity": 85,
+    "description": "Елегантна золота каблучка.",
+    "image": "img/ring1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Каблучка з діамантом",
+    "type": "ring",
+    "price": 4200,
+    "popularity": 40,
+    "description": "Розкішна каблучка з каменем.",
+    "image": "img/ring2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Срібна каблучка",
+    "type": "ring",
+    "price": 1800,
+    "popularity": 120,
+    "description": "Мінімалістична срібна каблучка з цирконієм.",
+    "image": "img/ring3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Подвійна срібна каблучка",
+    "type": "ring",
+    "price": 3000,
+    "popularity": 65,
+    "description": "Стильна сучасна каблучка зі срібла.",
+    "image": "img/ring4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Срібні сережки",
+    "type": "earrings",
+    "price": 1200,
+    "popularity": 150,
+    "description": "Стильні сережки для образу.",
+    "image": "img/ear1.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Золоті сережки",
+    "type": "earrings",
+    "price": 2600,
+    "popularity": 70,
+    "description": "Вишукані сережки у золотому стилі.",
+    "image": "img/ear2.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Сережки з перлинами",
+    "type": "earrings",
+    "price": 2100,
+    "popularity": 95,
+    "description": "Ніжні сережки з перлинами.",
+    "image": "img/ear3.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Мінімалістичні сережки",
+    "type": "earrings",
+    "price": 1100,
+    "popularity": 130,
+    "description": "Легкі сережки на кожен день.",
+    "image": "img/ear4.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Срібний браслет",
+    "type": "bracelet",
+    "price": 1800,
+    "popularity": 110,
+    "description": "Красивий срібний жіночий браслет.",
+    "image": "img/brac1.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Золотий браслет",
+    "type": "bracelet",
+    "price": 3500,
+    "popularity": 55,
+    "description": "Класичний золотий браслет.",
+    "image": "img/brac2.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Срібний браслет з камінням",
+    "type": "bracelet",
+    "price": 2400,
+    "popularity": 90,
+    "description": "Срібний браслет з декоративними камінцями.",
+    "image": "img/brac3.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Тонкий срібний браслет",
+    "type": "bracelet",
+    "price": 1500,
+    "popularity": 125,
+    "description": "Акуратний мінімалістичний браслет з натурального срібла.",
+    "image": "img/brac4.jpg"
+  }
+]

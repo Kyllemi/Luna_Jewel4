@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luna Jewelry</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Luna Jewelry</div>
+
+    <nav>
+        <a href="#home">Головна</a>
+        <a href="#products">Прикраси</a>
+        <a href="#news">Новини</a>
+        <a href="#contacts">Контакти</a>
+    </nav>
+
+    <button 
+class="register-btn"
+id="loginBtn"
+onclick="openAuth()">
+    Увійти
+</button>
+
+    <button class="cart-btn" onclick="openCart()">
+    Кошик <span id="cartCount">0</span>
+</button>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Пошук прикрас...">
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h1>Магазин стильних прикрас</h1>
+        <p>Каблучки, сережки, браслети</p>
+
+        <button onclick="scrollToProducts()">
+            Переглянути товари
+        </button>
+    </div>
+</section>
+
+<section id="products">
+
+    <h2>Наші прикраси</h2>
+
+<h2>Нова колекція "Sakura Blossom"</h2>
+
+<div class="new-collection"></div>
+
+    <div class="filters">
+        <button onclick="filterProducts('all')">Усі</button>
+
+        <button onclick="filterProducts('ring')">
+            Каблучки
+        </button>
+
+        <button onclick="filterProducts('earrings')">
+            Сережки
+        </button>
+
+        <button onclick="filterProducts('bracelet')">
+            Браслети
+        </button>
+
+        <button onclick="sortByPrice()">
+            Сортувати за ціною
+        </button>
+    </div>
+
+    <div class="products" id="productList"></div>
+
+    <div class="charts-section">
+
+    <h2>Графіка 2D</h2>
+
+    <div class="chart-buttons">
+        <button onclick="showChart('pie')">Кругова діаграма</button>
+        <button onclick="showChart('bar')">Гістограма</button>
+        <button onclick="showChart('line')">Графік</button>
+    </div>
+
+    <canvas id="productsChart"></canvas>
+
+</div>
+
+</section>
+
+<button class="news-toggle" onclick="toggleNewsPanel()">
+    ❯
+</button>
+
+<aside class="news-sidebar" id="news">
+
+    <h2>Новини</h2>
+
+    <div id="newsList"></div>
+
+</aside>
+
+<div class="subscribe" id="subscribeBox">
+
+    <h3>Підписка на новини</h3>
+
+    <p>
+        Бажаєте отримувати новини та знижки?
+    </p>
+
+    <button class="accept" onclick="acceptSubscribe()">
+        Прийняти
+    </button>
+
+    <button onclick="closeSubscribe()">
+        Відхилити
+    </button>
+
+</div>
+
+<div class="modal" id="adModal">
+
+    <div class="modal-content">
+
+        <h2>Реклама</h2>
+
+        <p id="adText">
+         Завантаження реклами...
+        </p>
+
+        <p>
+            Закриття через
+            <span id="timer">5</span>
+            сек.
+        </p>
+
+        <button id="closeAd" disabled onclick="closeAd()">
+            Закрити
+        </button>
+
+    </div>
+
+</div>
+
+<button id="toTop" onclick="scrollToTop()">
+    ↑
+</button>
+
+
+<div class="register-modal" id="authModal">
+
+    <div class="register-content">
+
+        <h2 id="authTitle">Авторизація</h2>
+
+        <input type="text" id="authPhone" placeholder="Номер телефону">
+
+        <input type="password" id="authPassword" placeholder="Пароль">
+
+        <input type="text" id="regFirstName" placeholder="Ім'я" class="register-field">
+
+        <input type="text" id="regLastName" placeholder="Прізвище" class="register-field">
+
+        <input type="password" id="regRepeatPassword" placeholder="Повторіть пароль" class="register-field">
+
+        <p id="authMessage"></p>
+
+        <button onclick="submitAuth()" id="authSubmitBtn">
+            Увійти
+        </button>
+
+        <button onclick="switchAuthMode()" class="switch-btn" id="switchAuthBtn">
+            Немає акаунта? Зареєструватись
+        </button>
+
+        <button class="close-register" onclick="closeAuth()">
+            Закрити
+        </button>
+
+    </div>
+
+</div>
+
+
+
+
+
+<div class="thanks-modal" id="thanksModal">
+
+    <div class="thanks-content">
+
+        <h2>Дякуємо за реєстрацію!</h2>
+
+        <p>
+            Ми будемо повідомляти вам про нові колекції.
+        </p>
+
+        <button onclick="closeThanks()">
+            Закрити
+        </button>
+
+    </div>
+
+</div>
+
+<div class="profile-box" id="profileBox">
+
+    <h3>Ваш профіль</h3>
+
+    <p id="profileName"></p>
+
+    <p id="profilePhone"></p>
+
+    <button onclick="logoutUser()">
+        Вийти
+    </button>
+
+</div>
+
+<div class="cart-panel" id="cartModal">
+
+    <div class="cart-header">
+        <h2>Кошик</h2>
+
+        <button class="cart-close" onclick="closeCart()">
+            ×
+        </button>
+    </div>
+
+    <div id="cartItems"></div>
+
+    <h3 id="cartTotal">Разом: 0 грн</h3>
+
+    <button class="order-btn" onclick="submitOrder()">
+        Відправити замовлення
+    </button>
+
+</div>
+
+<footer id="contacts">
+
+    <p>Luna Jewelry © 2026</p>
+
+    <p>
+        Телефон: +380991234567
+    </p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
